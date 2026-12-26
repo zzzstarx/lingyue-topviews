@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-26T05:50:51.437Z",
+  "notes": "Per-VIN 3D model packages for Lingyue. Files live under models/<CAR>/ in this repo; the app verifies sha256 before unpacking and falls back to the official cloud when an entry is missing or invalid.",
+  "models": {
+    "LFZ93AL9XSD306933": {
+      "carType": "C11",
+      "modelVersion": null,
+      "modelParam": {
+        "carType": "C11",
+        "selection": "智能香氛",
+        "year": 2026,
+        "carTypeCode": "300激光雷达版",
+        "colorCode": 14,
+        "roofColor": null
+      },
+      "version": "c11-2026-12-26",
+      "entry": "view.html",
+      "packages": {
+        "h5": {
+          "path": "models/C11/h5.zip",
+          "sha256": "0100e2dbcec7b75c9c3cbaabbdec37367c32a1a9ee63cdb4eabf13f558b3441d",
+          "bytes": 3955978
+        },
+        "src": {
+          "path": "models/C11/src.zip",
+          "sha256": "c007c927a8faf0dcd246d88d91f686baff2addc909255dc195b8f7798907a7be",
+          "bytes": 10377508
+        }
+      },
+      "updatedAt": "2026-12-26T05:50:51.437Z"
+    }
+  }
+}
